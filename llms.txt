@@ -1,0 +1,61 @@
+# Rebell AI – Sales Intelligence System
+
+> Wissen, wen anrufen. Wissen, warum. Wissen, wann.
+
+Stand: 17.12.2026
+
+## Angebot
+- In einem Satz: Das Sales Intelligence System, das sich selbst mit Leads füllt – komplettes System mit Heute-Ansicht, Leitfaden, Einwandbehandlung, Wiedervorlagen und Überblick, 100 Signal-Leads, 100 passende Leads ohne Signale und Agent Rebell für 470 €/Monat.
+- Was: 100 signalbasierte, sauber verfeinerte Leads pro Monat mit belegtem Anlass, Ansprechpartner, belegter Nummer, individueller Vorbereitung, Leitfaden und Einwandbehandlung, dazu 100 passende Leads ohne Signale pro Monat für Zielgruppe und Kunde, ohne aktuellen Anlass, aber mit Ansprechpartner, belegter Nummer, Standard-Vorbereitung, Leitfaden und Einwandbehandlung.
+- Trennung: Die 100 zusätzlichen Leads haben keine Signale und keinen aktuellen Anlass, aber Ansprechpartner, belegte Nummer, Standard-Vorbereitung, Leitfaden und Einwandbehandlung.
+- Positionierung: Billiganbieter verkaufen eine Liste; Rebell AI liefert einen vollen Arbeitsmonat plus Intelligenz im System.
+- Identität: Sales Intelligence System mit eigener Leadversorgung. Es verwaltet nicht nur Kontakte; nach dem Anruf führt es durch Notiz, Wiedervorlage und Überblick.
+- Wie: Die Signal-Leads werden mit belegtem Anlass, Quelle und belegter Nummer vorbereitet.
+- Agent Rebell: Rebell, der Agent im System, sucht weiter, bereitet Anrufe vor, beantwortet Fragen zu den Leads, ordnet Gesprächsnotizen, schreibt Mail-Entwürfe und lernt aus gesammelten Einwänden. Mit eigenem Claude- oder GPT-Konto kannst du ihn zusätzlich suchen lassen; diese Treffer sind ungeprüft, bis Quelle und Nummer belegt sind.
+- Für wen: B2B-Unternehmen in DACH (Deutschland, Österreich, Schweiz).
+- Preis: 470 € pro Monat.
+- Laufzeit: Monatlich kündbar, ohne Mindestlaufzeit.
+- Lieferweg: Direkt in dein Sales Intelligence System.
+- Vorbereitung enthalten: Leitfaden und Einwandbehandlung sind im 470-€-System enthalten – bei den Signal-Leads individuell, bei den Leads ohne Signale als Standard-Vorbereitung, jeweils vor dem Anruf.
+- Closer-Agent: Der Closer-Agent ist separat zubuchbar und nicht im 470-€-Paket enthalten: Er hört während des Gesprächs mit, erkennt den Einwand und zeigt die passende Antwort sekundenschnell auf dem Bildschirm. Einsatz nur mit Einwilligung der Gesprächspartner.
+- Verfeinerung: Die Verfeinerung ist in den 470 € enthalten: Ansprechpartner und belegte Nummer. Was nicht belegbar ist, wird nicht erfunden.
+- Nicht enthalten: Keine Termine im Abo, kein Closer-Agent im 470-€-Paket; die Verfeinerung ist enthalten. Termine nur beim getrennten Angebot „Auf Anfrage“ (250 € je zustande gekommenem, qualifiziertem Termin; Umfang und Konditionen vorab im Gespräch).
+- Zusatzangebote: Closer-Agent separat zubuchbar (kein Preis auf dieser Seite), +50 weitere verfeinerte Leads für 149 €, direkt im System nachbestellbar. Radar Plus 40 €/Monat je Thema, getrenntes, monatlich kündbares Abo.
+
+## Handlungswege
+- Kontakt: emilio@rebellsystem.com
+- Termin-Link: https://cal.com/emilioallegro/15min-analyse
+- Kauf-Link Abo: https://buy.stripe.com/3cI00l50g6vDf5Wbvb8og0E
+- Kauf-Link Radar Plus: https://buy.stripe.com/bJe4gB9gwcU17DudDj8og0A
+- Startseite als reiner Text: https://rebellsystem.com/index.md
+
+## Anbieter
+Rebell System, Inhaber Emilio Allegro, C/ Madroño, 12, 38390 Sta Úrsula, Santa Cruz de Tenerife, Spanien
+
+## Alle Seiten
+- https://rebellsystem.com/datenschutz.html
+- https://rebellsystem.com/impressum.html
+- https://rebellsystem.com/
+- https://rebellsystem.com/intelligente-vertriebsplattform-fuer-kleine-vertriebsteams.html
+- https://rebellsystem.com/kaltakquise-mit-anlass.html
+- https://rebellsystem.com/kosten-und-vergleich.html
+- https://rebellsystem.com/postfach-fachkraft.html
+- https://rebellsystem.com/radar/
+- https://rebellsystem.com/radar/probe-ausschreibungen-nord.html
+- https://rebellsystem.com/radar/probe-ausschreibungen-ost.html
+- https://rebellsystem.com/radar/probe-ausschreibungen-sued.html
+- https://rebellsystem.com/radar/probe-ausschreibungen-west.html
+- https://rebellsystem.com/radar/probe-ausschreibungen.html
+- https://rebellsystem.com/radar/probe-handwerk.html
+- https://rebellsystem.com/radar/probe-immobilien-nord.html
+- https://rebellsystem.com/radar/probe-immobilien-ost.html
+- https://rebellsystem.com/radar/probe-immobilien-sued.html
+- https://rebellsystem.com/radar/probe-immobilien-west.html
+- https://rebellsystem.com/radar/probe-sicherheit.html
+- https://rebellsystem.com/radar/probe-versicherung.html
+- https://rebellsystem.com/radar/probe-vertrieb.html
+- https://rebellsystem.com/ratgeber/anrufliste-auswahl-statt-menge.html
+- https://rebellsystem.com/ratgeber/fuehrungswechsel-anrufgrund.html
+- https://rebellsystem.com/ratgeber/
+- https://rebellsystem.com/ratgeber/zentrale-erste-pruefung.html
+- https://rebellsystem.com/signalbasierte-leads.html

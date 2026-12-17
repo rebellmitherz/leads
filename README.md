@@ -1,19 +1,8 @@
-# Rebellsystem Signal-Leads — Verkaufs-Website
+# Rebell AI – Sales Intelligence System
 
-Statische, eigenständige Landingpage für das Produkt **„B2B-Leads mit echtem Kaufsignal + Kaufbereitschafts-Analyse"** (ab 500 €). GitHub-Pages-ready, keine externen Tracker, keine externen Fonts (DSGVO-schonend).
+Statische Website für https://rebellsystem.com/ — „Das Sales Intelligence System, das sich selbst mit Leads füllt.“
 
-## Dateien
-- `index.html` — Hauptseite (Hero, Kaufsignale, Was-du-bekommst, Ablauf, Premium-Gate, Preise, FAQ, CTA).
-- `impressum.html` / `datenschutz.html` — Rechtstexte.
-- `.nojekyll` — verhindert Jekyll-Verarbeitung bei GitHub Pages.
-
-## Calendly
-Der „Termin buchen"-Link ist gesetzt auf `https://calendly.com/rebellsystem/rebellsystem` (in `index.html` unten im `<script>`, Konstante `CALENDLY`). Auf `""` setzen, falls alle Buttons stattdessen per E-Mail (`mailto:emilio@rebellsystem.com`) laufen sollen.
-
-## GitHub Pages aktivieren
-1. Repo `rebellmitherz/leads` pushen (siehe unten).
-2. GitHub → Settings → Pages → Source: `Deploy from a branch` → Branch `main` / `/ (root)`.
-3. Optional: eigene Domain (z. B. `leads.rebellsystem.com`) eintragen + DNS-CNAME setzen + „Enforce HTTPS".
-
-## Lokal ansehen
-`index.html` einfach im Browser öffnen.
+- 470 € pro Monat inklusive Verfeinerung: 100 signalbasierte verfeinerte Leads plus 100 passende Leads ohne Signale.
+- +50 weitere verfeinerte Leads für 149 €. Der Closer-Agent ist separat zubuchbar.
+- Termin: https://cal.com/emilioallegro/15min-analyse
+- GitHub Pages: Branch `main`, Root, CNAME `rebellsystem.com`.
